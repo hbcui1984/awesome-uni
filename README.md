@@ -25,6 +25,7 @@
 1. [uni-ai x](https://github.com/dcloudio/uni-ai-x):一个开源的、全平台的、原生的、云端一体的ai聊天套件。
 2. [uni-pay](https://github.com/dcloudio/uni-pay)：全场景统一支付解决方案，一套代码极简接入微信、支付宝等多端支付。
 3. [uni-im](https://github.com/dcloudio/uni-im)：一款云端一体、全平台、免费且开源的即时通讯系统
+4. [Mugsun UI (mugsun-uniappx-ui)](https://github.com/mugsun/mugsun-uniappx-ui)：面向 uni-app x 蒸汽模式与标准 TS 的五端开源 UI 组件库（151 个组件 + 9 套场景模板，支持 Android / iOS / HarmonyOS 6.0+ / 微信小程序 / Web，MIT 协议）
 
 ## 文章
 
